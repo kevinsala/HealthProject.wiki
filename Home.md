@@ -30,6 +30,13 @@ _Electrocardiography page of the Android application_
 
 ## Shield Design
 The custom shield has been designed with [CadSoft EAGLE](http://www.cadsoftusa.com/) software. This design is completely functional and it has been tested. All related files are included in the ['Shield' folder](https://github.com/kevinsala/HealthProject/tree/master/Shield)
+
+### Functional Block Diagram
+The next figure represents the functional block diagram of the designed equipment.
+
+![Functional block diagram](https://cloud.githubusercontent.com/assets/7224381/12680336/92172ce6-c6a9-11e5-8a45-736ef8f81a39.png)
+_Functional block diagram_
+
 ### Electronic schematic
 ![Electronic schematic](https://cloud.githubusercontent.com/assets/7224381/12681147/6b867c54-c6ad-11e5-9417-b50e3f6e7696.jpg)
 
