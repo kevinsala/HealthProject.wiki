@@ -22,11 +22,11 @@ The next pictures shows the Android application and its friendly user interface.
 
 ![Main page](https://cloud.githubusercontent.com/assets/7224381/12695507/c0be4e9c-c750-11e5-9e37-5c61616f7aed.jpg)
 
-Menu of the Android application
+_Menu of the Android application_
 
 ![Electrocardiography feature](https://cloud.githubusercontent.com/assets/7224381/12695511/e9be8000-c750-11e5-81bb-d897610ca936.jpg)
 
-Electrocardiography page of the Android application
+_Electrocardiography page of the Android application_
 
 ## Shield Design
 The custom shield has been designed with [CadSoft EAGLE](http://www.cadsoftusa.com/) software. This design is completely functional and it has been tested. All related files are included in the ['Shield' folder](https://github.com/kevinsala/HealthProject/tree/master/Shield)
