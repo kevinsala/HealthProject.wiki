@@ -33,16 +33,16 @@ The custom shield has been designed with [CadSoft EAGLE](http://www.cadsoftusa.c
 ### Electronic schematic
 ![Electronic schematic](https://cloud.githubusercontent.com/assets/7224381/12681147/6b867c54-c6ad-11e5-9417-b50e3f6e7696.jpg)
 
-Electronic schematic of the shield
+_Electronic schematic of the shield_
 ### Board Design
 ![Board design 1](https://cloud.githubusercontent.com/assets/7224381/12681143/66925826-c6ad-11e5-9c03-abb2e25c0591.jpg)
 
 
-Board design without conductive tracks
+_Board design without conductive tracks_
 
 ![Board design 2](https://cloud.githubusercontent.com/assets/7224381/12681141/65e5ccb4-c6ad-11e5-9320-287f403a467a.jpg)
 
-Board design with conductive tracks (Complete)
+_Board design with conductive tracks (Complete)_
 
 ## Arduino Software
 The Arduino code is located in the ['Arduino' folder](https://github.com/kevinsala/HealthProject/tree/master/Arduino). It contains the implementation of all the features except the blood pressure measurement.
