@@ -2,7 +2,7 @@
 
 This project aims to design and implement a portable HealthCare equipment. For the sensor interface, this project uses an **Arduino** Uno microcontroller. For connecting different sensors to the Arduino board, this project has also designed a **custom shield**. For controlling the interface, as well as showing the measurements results, this project uses an **Android application**.
 
-:warning: **_Disclaimer: This Project is for educational and experimental purposes only. It should **not** be used for diagnostic or for medical operations of any sort._**:warning: 
+:warning: **_Disclaimer: This Project is for educational and experimental purposes only. It should not be used for diagnostic or for medical operations of any sort._**:warning: 
 
 ## Available Measurements
 * Electrocardiography and heart rate.
